@@ -55,6 +55,7 @@ Después de la configuración:
 - Los dispositivos estarán organizados por VLAN.
 - Solo los equipos autorizados podrán comunicarse según las políticas de acceso.
 - La red funcionará correctamente con la segmentación configurada.
+<img width="1365" height="555" alt="Captura png" src="https://github.com/user-attachments/assets/6faadd46-7d9a-4c45-abc4-5f4fd496166a" />
 
 
 ## Licencia
